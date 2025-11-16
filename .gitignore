@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Pytest cache
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files and outputs
+*.log
+*.out
+
+# Sensitive info
+*.env
+apikey.txt
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+
+# Compiled LaTeX/intermediate files (if any docs)
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+*.bbl
+*.blg
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Misc
+*.bak
+*.tmp

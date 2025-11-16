@@ -1,0 +1,250 @@
+{
+  "boil water in a kettle": {
+    "a92d8d134656bdbf8666210190dad2fc28bf724e9536ab18d5cb570e87665e2e": {
+      "plan": [
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(kettle-1, kitchen.counter-1)",
+        "Maps_to_obj(sink-1)",
+        "toggle_on(sink-1)",
+        "Maps_to_obj(kettle-1)",
+        "pick_up(kettle-1)",
+        "toggle_on(kettle-1)"
+      ],
+      "goal": {
+        "kettle-1": {
+          "location": "robot_hand"
+        }
+      }
+    }
+  },
+  "make boiled eggs": {
+    "a92d8d134656bdbf8666210190dad2fc28bf724e9536ab18d5cb570e87665e2e": {
+      "plan": [
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(egg-box-1, kitchen.counter-1)",
+        "Maps_to_obj(kettle-1)",
+        "toggle_on(kettle-1)",
+        "Maps_to_obj(egg-box-1)",
+        "pick_up(egg-box-1)"
+      ],
+      "goal": {
+        "egg-box-1": {
+          "location": "robot_hand"
+        }
+      }
+    }
+  },
+  "make coffee ": {
+    "a92d8d134656bdbf8666210190dad2fc28bf724e9536ab18d5cb570e87665e2e": {
+      "plan": [
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(mug-1, kitchen.counter-1)",
+        "Maps_to_obj(coffee-beans-1)",
+        "pick_up(coffee-beans-1)"
+      ],
+      "goal": {
+        "mug-1": {
+          "location": "kitchen.counter-1"
+        }
+      }
+    }
+  },
+  "Boil water ": {
+    "a92d8d134656bdbf8666210190dad2fc28bf724e9536ab18d5cb570e87665e2e": {
+      "plan": [
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(mug-1, kitchen.counter-1)",
+        "Maps_to_obj(kettle-1)",
+        "open_obj(kettle-1)",
+        "toggle_on(kettle-1)"
+      ],
+      "goal": {
+        "mug-1": {
+          "location": "kitchen.counter-1"
+        }
+      }
+    }
+  },
+  "Open fridge and Get milk ": {
+    "a92d8d134656bdbf8666210190dad2fc28bf724e9536ab18d5cb570e87665e2e": {
+      "plan": [
+        "Maps_to_obj(fridge-1)",
+        "open_obj(fridge-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "pick_up(milk-carton-1)",
+        "Maps_to_obj(fridge-1)",
+        "close_obj(fridge-1)"
+      ],
+      "goal": {
+        "milk-carton-1": {
+          "location": "robot_hand"
+        }
+      }
+    }
+  },
+  "where is milk carton ": {
+    "a92d8d134656bdbf8666210190dad2fc28bf724e9536ab18d5cb570e87665e2e": {
+      "plan": [
+        "Maps_to_obj(mug-1)",
+        "pick_up(mug-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(mug-1, kitchen.counter-1)",
+        "Maps_to_obj(milk-carton-1)",
+        "pick_up(milk-carton-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(milk-carton-1, kitchen.counter-1)"
+      ],
+      "goal": {
+        "milk-carton-1": {
+          "location": "kitchen.counter-1"
+        }
+      }
+    }
+  },
+  "open the fridge and get milk carton from it ": {
+    "a92d8d134656bdbf8666210190dad2fc28bf724e9536ab18d5cb570e87665e2e": {
+      "plan": [
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(milk-carton-1, kitchen.counter-1)",
+        "Maps_to_obj(fridge-1)",
+        "open_obj(fridge-1)",
+        "Maps_to_obj(milk-carton-1)",
+        "pick_up(milk-carton-1)"
+      ],
+      "goal": {
+        "milk-carton-1": {
+          "location": "robot_hand"
+        }
+      }
+    }
+  },
+  "wash dishes if there are dirty dishes in the sink": {
+    "5eaa05ad3f3988a462dc83d54d8693742dccde99e2542ac7a486f7c37ad23512": {
+      "plan": [
+        "Maps_to_obj(plate-1)",
+        "pick_up(plate-1)",
+        "Maps_to_obj(kitchen.sink-basin)",
+        "put_on(plate-1, kitchen.sink-basin)",
+        "Maps_to_obj(plate-2)",
+        "pick_up(plate-2)",
+        "Maps_to_obj(kitchen.sink-basin)",
+        "put_on(plate-2, kitchen.sink-basin)"
+      ],
+      "goal": {
+        "plate-1": {
+          "location": "kitchen.sink-basin"
+        }
+      }
+    }
+  },
+  "make toast": {
+    "5eaa05ad3f3988a462dc83d54d8693742dccde99e2542ac7a486f7c37ad23512": {
+      "plan": [
+        "Maps_to_obj(mug-1)",
+        "pick_up(mug-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(mug-1, kitchen.counter-1)",
+        "Maps_to_obj(bread-loaf-1)",
+        "pick_up(bread-loaf-1)",
+        "Maps_to_obj(toaster-1)",
+        "put_on(bread-loaf-1, toaster-1)"
+      ],
+      "goal": {
+        "mug-1": {
+          "location": "kitchen.counter-1"
+        }
+      }
+    }
+  },
+  "make sandwich": {
+    "5eaa05ad3f3988a462dc83d54d8693742dccde99e2542ac7a486f7c37ad23512": {
+      "plan": [
+        "Maps_to_obj(cabinet-1)",
+        "open_obj(cabinet-1)",
+        "pick_up(mug-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(mug-1, kitchen.counter-1)",
+        "Maps_to_obj(cabinet-1)",
+        "open_obj(cabinet-1)",
+        "pick_up(mug-2)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(mug-2, kitchen.counter-1)",
+        "Maps_to_obj(cabinet-1)",
+        "open_obj(cabinet-1)",
+        "pick_up(plate-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(plate-1, kitchen.counter-1)",
+        "Maps_to_obj(cabinet-1)",
+        "open_obj(cabinet-1)",
+        "pick_up(plate-2)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(plate-2, kitchen.counter-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "pick_up(bowl-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(bowl-1, kitchen.counter-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "pick_up(butter-pack-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(butter-pack-1, kitchen.counter-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "pick_up(bread-loaf-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(bread-loaf-1, kitchen.counter-1)",
+        "Maps_to_obj(cabinet-2)",
+        "open_obj(cabinet-2)",
+        "pick_up(sugar-jar-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(sugar-jar-1, kitchen.counter-1)",
+        "Maps_to_obj(cabinet-2)",
+        "open_obj(cabinet-2)",
+        "pick_up(salt-jar-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(salt-jar-1, kitchen.counter-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "pick_up(apple-1)",
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(apple-1, kitchen.counter-1)"
+      ],
+      "goal": {
+        "mug-1": {
+          "location": "kitchen.counter-1"
+        }
+      }
+    }
+  },
+  "make tea": {
+    "5eaa05ad3f3988a462dc83d54d8693742dccde99e2542ac7a486f7c37ad23512": {
+      "plan": [
+        "Maps_to_obj(kitchen.counter-1)",
+        "put_on(kettle-1, kitchen.counter-1)",
+        "Maps_to_obj(kettle-1)",
+        "toggle_on(kettle-1)",
+        "Maps_to_obj(cabinet-3)",
+        "open_obj(cabinet-3)",
+        "pick_up(tea-bag-box-1)"
+      ],
+      "goal": {
+        "kettle-1": {
+          "location": "kitchen.counter-1"
+        }
+      }
+    }
+  },
+  "slice an apple": {
+    "5eaa05ad3f3988a462dc83d54d8693742dccde99e2542ac7a486f7c37ad23512": {
+      "plan": [
+        "Maps_to_obj(apple-1)",
+        "Maps_to_obj(knife-1)",
+        "pick_up(knife-1)",
+        "Maps_to_obj(apple-1)",
+        "slice_obj(apple-1)"
+      ],
+      "goal": {
+        "apple-1": {
+          "location": "kitchen.counter-1"
+        }
+      }
+    }
+  }
+}

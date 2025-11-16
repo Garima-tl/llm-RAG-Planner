@@ -1,0 +1,341 @@
+{
+  "metadata": {
+    "name": "Extensive Kitchen Ontology",
+    "version": "1.1",
+    "description": "A large-scale structured ontology for a realistic household kitchen with detailed physical properties covering appliances, containers, utensils, ingredients, surfaces, and hierarchical locations. Corrections: standardized location references so items reference container IDs (when inside a container) or top-level location IDs; moved misplaced entries; added optional `interior` pointers for appliances that have an interior." 
+  },
+
+  "robot": {
+    "location": "kitchen.floor",
+    "holding": null,
+    "gripper_state": "open"
+  },
+
+  "locations": {
+    "kitchen.floor": {},
+    "kitchen.island-top": {},
+    "kitchen.counter-1": {},
+    "kitchen.counter-2": {},
+    "kitchen.stove-top": {},
+    "kitchen.sink-basin": {},
+    "kitchen.sink-left": {},
+    "kitchen.sink-right": {},
+    "kitchen.wall-cabinet-row1": {},
+    "kitchen.wall-cabinet-row2": {},
+    "kitchen.fridge-interior": {},
+    "kitchen.fridge-door-shelf": {},
+    "kitchen.freezer-interior": {},
+    "kitchen.pantry": {},
+    "kitchen.pantry-top-shelf": {},
+    "kitchen.pantry-mid-shelf": {},
+    "kitchen.pantry-bottom-shelf": {},
+    "kitchen.drawer-bank1-top": {},
+    "kitchen.drawer-bank1-mid": {},
+    "kitchen.drawer-bank1-bottom": {},
+    "kitchen.drawer-bank2-top": {},
+    "kitchen.drawer-bank2-mid": {},
+    "kitchen.drawer-bank2-bottom": {},
+    "kitchen.cabinet-under-sink": {},
+    "kitchen.cabinet-over-stove": {},
+    "kitchen.oven-interior": {},
+    "kitchen.microwave-interior": {},
+    "kitchen.dishwasher-interior": {},
+    "kitchen.trash-bin-interior": {}
+  },
+
+  "appliances": {
+    "fridge-1": {
+      "type": "Appliance",
+      "properties": ["Openable", "Closable", "Container", "ColdStorage"],
+      "state": { "isOpen": false, "temperature": 4 },
+      "location": "kitchen.floor",
+      "interior": "kitchen.fridge-interior",
+      "door_shelf": "kitchen.fridge-door-shelf"
+    },
+    "freezer-1": {
+      "type": "Appliance",
+      "properties": ["Openable", "Closable", "DeepColdStorage", "Container"],
+      "state": { "isOpen": false, "temperature": -10 },
+      "location": "kitchen.floor",
+      "interior": "kitchen.freezer-interior"
+    },
+    "microwave-1": {
+      "type": "Appliance",
+      "properties": ["Openable", "Closable", "Heatable", "Container"],
+      "state": { "isOpen": false, "isOn": false, "timer": 0 },
+      "location": "kitchen.counter-1",
+      "interior": "kitchen.microwave-interior"
+    },
+    "oven-1": {
+      "type": "Appliance",
+      "properties": ["Openable", "Closable", "Heatable", "Container"],
+      "state": { "isOpen": false, "temperature": 25, "isOn": false },
+      "location": "kitchen.floor",
+      "interior": "kitchen.oven-interior"
+    },
+    "stove-1": {
+      "type": "Appliance",
+      "properties": ["Heatable", "Burner", "Switchable"],
+      "state": { "isOn": false, "temperature": 25 },
+      "location": "kitchen.stove-top"
+    },
+    "coffee-machine-1": {
+      "type": "Appliance",
+      "properties": ["Switchable", "CoffeeMaker", "Container", "Openable", "Closable"],
+      "state": { "isOn": false, "isOpen": false, "hasWater": true, "hasBeans": true },
+      "location": "kitchen.counter-1"
+    },
+    "kettle-1": {
+      "type": "Appliance",
+      "properties": ["Heatable", "Switchable", "Openable", "Pickupable", "Container"],
+      "state": { "isOn": false, "isOpen": false, "waterLevel": "0.5L", "maxWaterLevel": "1L" },
+      "location": "kitchen.counter-2"
+    },
+    "toaster-1": {
+      "type": "Appliance",
+      "properties": ["Switchable"],
+      "state": { "isOn": false },
+      "location": "kitchen.counter-2"
+    },
+    "blender-1": {
+      "type": "Appliance",
+      "properties": ["Blending", "Switchable", "Container"],
+      "state": { "isOn": false, "attachedJar": "blender-jar-1" },
+      "location": "kitchen.counter-1"
+    },
+    "dishwasher-1": {
+      "type": "Appliance",
+      "properties": ["Openable", "Closable", "Washable"],
+      "state": { "isOpen": false, "isRunning": false },
+      "location": "kitchen.floor",
+      "interior": "kitchen.dishwasher-interior"
+    },
+    "sink-1": {
+      "type": "Appliance",
+      "properties": ["WaterSource", "Drain", "Switchable"],
+      "state": { "waterFlow": false },
+      "location": "kitchen.sink-basin"
+    }
+  },
+
+  "containers": {
+    "cabinet-1": {
+      "type": "Cabinet",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.wall-cabinet-row1"
+    },
+    "cabinet-2": {
+      "type": "Cabinet",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.wall-cabinet-row1"
+    },
+    "cabinet-3": {
+      "type": "Cabinet",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.wall-cabinet-row2"
+    },
+    "drawer-1": {
+      "type": "Drawer",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.drawer-bank1-top"
+    },
+    "drawer-2": {
+      "type": "Drawer",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.drawer-bank1-mid"
+    },
+    "drawer-3": {
+      "type": "Drawer",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.drawer-bank1-bottom"
+    },
+    "drawer-4": {
+      "type": "Drawer",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.drawer-bank2-top"
+    },
+    "drawer-5": {
+      "type": "Drawer",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.drawer-bank2-mid"
+    },
+    "drawer-6": {
+      "type": "Drawer",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false },
+      "location": "kitchen.drawer-bank2-bottom"
+    },
+    "pantry-shelf-1": {
+      "type": "Shelf",
+      "properties": ["Placeable", "Container"],
+      "location": "kitchen.pantry-top-shelf"
+    },
+    "pantry-shelf-2": {
+      "type": "Shelf",
+      "properties": ["Placeable", "Container"],
+      "location": "kitchen.pantry-mid-shelf"
+    },
+    "pantry-shelf-3": {
+      "type": "Shelf",
+      "properties": ["Placeable", "Container"],
+      "location": "kitchen.pantry-bottom-shelf"
+    },
+    "trash-bin-1": {
+      "type": "TrashBin",
+      "properties": ["Openable", "Closable", "Container"],
+      "state": { "isOpen": false, "fillLevel": "30%" },
+      "location": "kitchen.floor"
+    }
+  },
+
+  "utensils": {
+    "mug-1": {
+      "type": "Utensil",
+      "properties": ["Pickupable", "Pourable", "Container"],
+      "location": "cabinet-1"
+    },
+    "mug-2": {
+      "type": "Utensil",
+      "properties": ["Pickupable", "Pourable", "Container"],
+      "location": "cabinet-1"
+    },
+    "plate-1": { "type": "Utensil", "properties": ["Pickupable", "Placeable"], "location": "cabinet-1" },
+    "plate-2": { "type": "Utensil", "properties": ["Pickupable", "Placeable"], "location": "cabinet-1" },
+    "bowl-1": { "type": "Utensil", "properties": ["Pickupable", "Container"], "location": "cabinet-2" },
+    "bowl-2": { "type": "Utensil", "properties": ["Pickupable", "Container"], "location": "cabinet-2" },
+    "spoon-1": { "type": "Utensil", "properties": ["Pickupable"], "location": "kitchen.drawer-bank1-top" },
+    "spoon-2": { "type": "Utensil", "properties": ["Pickupable"], "location": "kitchen.drawer-bank1-top" },
+    "fork-1": { "type": "Utensil", "properties": ["Pickupable"], "location": "kitchen.drawer-bank1-top" },
+    "knife-1": { "type": "Tool", "properties": ["Pickupable", "Sharp"], "location": "drawer-2" },
+    "knife-2": { "type": "Tool", "properties": ["Pickupable", "Sharp"], "location": "drawer-2" },
+    "chopping-board-1": { "type": "Tool", "properties": ["Pickupable", "Placeable"], "location": "drawer-3" },
+    "pan-1": { "type": "Pan", "properties": ["Pickupable", "Heatable", "Container"], "location": "cabinet-3" },
+    "pan-2": { "type": "Pan", "properties": ["Pickupable", "Heatable", "Container"], "location": "cabinet-3" },
+    "pot-1": { "type": "Pot", "properties": ["Pickupable", "Heatable", "Container"], "location": "cabinet-3" },
+    "pot-2": { "type": "Pot", "properties": ["Pickupable", "Heatable", "Container"], "location": "cabinet-3" },
+    "blender-jar-1": {
+      "type": "Container",
+      "properties": ["Pickupable", "Pourable", "Container"],
+      "location": "kitchen.counter-1"
+    }
+  },
+
+  "ingredients": {
+    "milk-carton-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable", "Pourable", "Refrigerated"],
+      "location": "kitchen.fridge-interior"
+    },
+    "egg-box-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable", "Fragile", "Refrigerated"],
+      "location": "kitchen.fridge-interior"
+    },
+    "butter-pack-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable", "Refrigerated"],
+      "location": "kitchen.fridge-interior"
+    },
+    "bread-loaf-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable"],
+      "location": "pantry-shelf-2"
+    },
+    "rice-bag-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable"],
+      "location": "pantry-shelf-3"
+    },
+    "flour-bag-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable"],
+      "location": "pantry-shelf-3"
+    },
+    "sugar-jar-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable", "Pourable"],
+      "location": "cabinet-2"
+    },
+    "salt-jar-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable", "Pourable"],
+      "location": "cabinet-2"
+    },
+    "coffee-beans-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable"],
+      "location": "cabinet-3"
+    },
+    "tea-bag-box-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable"],
+      "location": "cabinet-3"
+    },
+    "oil-bottle-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable", "Pourable"],
+      "location": "cabinet-3"
+    },
+    "apple-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable", "Sliceable"],
+      "location": "kitchen.counter-1"
+    },
+    "ice-cubes-1": {
+      "type": "Ingredient",
+      "properties": ["Pickupable", "Pourable", "Frozen"],
+      "location": "kitchen.freezer-interior"
+    }
+  },
+
+  "tools_and_devices": {
+    "thermometer-1": {
+      "type": "Device",
+      "properties": ["Pickupable", "Measuring"],
+      "location": "drawer-4"
+    },
+    "measuring-cup-1": {
+      "type": "Device",
+      "properties": ["Pickupable", "Pourable"],
+      "location": "drawer-4"
+    },
+    "weighing-scale-1": {
+      "type": "Device",
+      "properties": ["Pickupable"],
+      "location": "kitchen.counter-2"
+    },
+    "whisk-1": {
+      "type": "Tool",
+      "properties": ["Pickupable"],
+      "location": "drawer-3"
+    },
+    "spatula-1": {
+      "type": "Tool",
+      "properties": ["Pickupable"],
+      "location": "drawer-3"
+    },
+    "tongs-1": {
+      "type": "Tool",
+      "properties": ["Pickupable"],
+      "location": "drawer-3"
+    },
+    "grater-1": {
+      "type": "Tool",
+      "properties": ["Pickupable"],
+      "location": "cabinet-3"
+    },
+    "peeler-1": {
+      "type": "Tool",
+      "properties": ["Pickupable"],
+      "location": "drawer-4"
+    }
+  }
+}
